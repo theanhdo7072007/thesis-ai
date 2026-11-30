@@ -1,5 +1,19 @@
 [
   {
+    "id": "2ebc18f56ead699c",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "snippet": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
+    "published": "Sun, 29 Nov 2026 20:17:39 +0000",
+    "summary_vi": "Tàu vũ trụ Cygnus XL của Northrop Grumman đã thực hiện thành công sứ mệnh CRS-25, vận chuyển khoảng 11.000 pound hàng hóa bao gồm các nghiên cứu khoa học và thiết bị công nghệ lên Trạm Vũ trụ Quốc tế.",
+    "open_question_vi": "Cụ thể những nghiên cứu khoa học và công nghệ nào đã được gửi lên Trạm Vũ trụ Quốc tế trong sứ mệnh CRS-25 này?",
+    "learned_at": "2026-11-30T04:26:45+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "da3bf03ea2a06ade",
     "category": "science",
     "source": "www.nasa.gov",
