@@ -1,5 +1,19 @@
 [
   {
+    "id": "8785a21bc4b5969f",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Hubble Spots Sea of Stars",
+    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+    "snippet": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+    "published": "Tue, 01 Dec 2026 16:13:32 +0000",
+    "summary_vi": "Kính viễn vọng không gian Hubble của NASA đã ghi lại hình ảnh một vùng tập trung dày đặc các ngôi sao nằm gần khu vực phình thiên hà. Hình ảnh này cho thấy sự đa dạng về màu sắc của các ngôi sao trong khu vực đó.",
+    "open_question_vi": "Những đặc điểm cụ thể nào của các ngôi sao trong vùng phình thiên hà được tiết lộ qua các quan sát này của Hubble?",
+    "learned_at": "2026-12-01T20:57:41+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "2ebc18f56ead699c",
     "category": "science",
     "source": "www.nasa.gov",
