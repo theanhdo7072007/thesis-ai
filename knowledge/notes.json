@@ -1,5 +1,33 @@
 [
   {
+    "id": "bfb1b3e16a199eee",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "snippet": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+    "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang đã hoàn thiện quy định cho phép các ngân hàng và tổ chức tín dụng tại Hoa Kỳ sử dụng bên trung gian để chuyển tiền thông qua dịch vụ thanh toán tức thời FedNow.",
+    "open_question_vi": "Việc sử dụng bên trung gian trong hệ thống FedNow sẽ ảnh hưởng như thế nào đến quy trình bảo mật và tốc độ giao dịch thực tế?",
+    "learned_at": "2026-12-03T02:08:39+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "a391007f29d10a7f",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+    "snippet": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
+    "published": "Wed, 02 Dec 2026 20:22:56 +0000",
+    "summary_vi": "Phi hành đoàn của sứ mệnh Expedition 74 đã tổ chức sự kiện tại Trung tâm Vũ trụ Houston để kỷ niệm sự trở về an toàn từ Trạm Vũ trụ Quốc tế và tri ân các đội ngũ hỗ trợ trên mặt đất.",
+    "open_question_vi": "Những thành tựu khoa học cụ thể nào đã đạt được trong suốt quá trình thực hiện sứ mệnh Expedition 74 trên Trạm Vũ trụ Quốc tế?",
+    "learned_at": "2026-12-03T02:08:39+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "8785a21bc4b5969f",
     "category": "science",
     "source": "www.nasa.gov",
