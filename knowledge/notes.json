@@ -1,5 +1,19 @@
 [
   {
+    "id": "0a123112d543b26d",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+    "snippet": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+    "published": "Thu, 03 Dec 2026 21:14:28 +0000",
+    "summary_vi": "Tiến sĩ Lori Glaze, người đứng đầu Ban Giám đốc Sứ mệnh Chuyến bay Vũ trụ của Con người tại NASA, sẽ nghỉ hưu vào ngày 31 tháng 12 sau 19 năm cống hiến. Bà đã đóng vai trò quan trọng trong các nỗ lực đưa người Mỹ trở lại môi trường mặt trăng.",
+    "open_question_vi": "Ai sẽ là người kế nhiệm bà Lori Glaze để tiếp quản các dự án quan trọng của NASA trong tương lai?",
+    "learned_at": "2026-12-04T04:12:02+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "bfb1b3e16a199eee",
     "category": "finance",
     "source": "www.federalreserve.gov",
