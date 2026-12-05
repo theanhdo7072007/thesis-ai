@@ -1,5 +1,33 @@
 [
   {
+    "id": "f2cef3cdd1efe5a0",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "snippet": "Federal Reserve Board announces approval of application by First Bancorp",
+    "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang Hoa Kỳ đã chính thức phê duyệt đơn đăng ký của First Bancorp.",
+    "open_question_vi": "Nội dung chi tiết của đơn đăng ký mà First Bancorp đã đệ trình lên Cục Dự trữ Liên bang là gì?",
+    "learned_at": "2026-12-05T11:52:34+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "2da4d431d11f7099",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Artemis III Crew Inspects Orion",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+    "snippet": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+    "published": "Fri, 04 Dec 2026 17:19:39 +0000",
+    "summary_vi": "Các phi hành gia của sứ mệnh Artemis III đã thực hiện kiểm tra tàu vũ trụ Orion để chuẩn bị cho các thử nghiệm ghép nối trong không gian.",
+    "open_question_vi": "Các thử nghiệm ghép nối và tiếp cận cụ thể nào sẽ được thực hiện trong sứ mệnh Artemis III?",
+    "learned_at": "2026-12-05T11:52:34+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "0a123112d543b26d",
     "category": "science",
     "source": "www.nasa.gov",
