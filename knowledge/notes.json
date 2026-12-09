@@ -1,5 +1,19 @@
 [
   {
+    "id": "86269aa9843e48ac",
+    "category": "technology",
+    "source": "blog.python.org",
+    "title": "Python 3.15.3 and 3.14.11 are out",
+    "url": "https://blog.python.org/2026/12/python-3153-31411/",
+    "snippet": "Get yer bug fixes",
+    "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+    "summary_vi": "Các phiên bản Python 3.15.3 và 3.14.11 đã được phát hành nhằm mục đích sửa lỗi.",
+    "open_question_vi": "Những lỗi cụ thể nào đã được khắc phục trong các bản cập nhật Python 3.15.3 và 3.14.11 này?",
+    "learned_at": "2026-12-09T16:35:11+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "eee241915d7ac03e",
     "category": "science",
     "source": "www.nasa.gov",
