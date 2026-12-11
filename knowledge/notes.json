@@ -1,5 +1,47 @@
 [
   {
+    "id": "0a82cc59f42bc87c",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "snippet": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang đã ban hành các biện pháp cưỡng chế đối với cựu nhân viên của ba ngân hàng gồm BancFirst, Bank of Hawaii và Frost Bank.",
+    "open_question_vi": "Cụ thể những hành vi vi phạm nào đã dẫn đến các biện pháp cưỡng chế đối với các cựu nhân viên này?",
+    "learned_at": "2026-12-11T19:28:12+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "9ce4ebd9066d7f81",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+    "snippet": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+    "published": "Thu, 10 Dec 2026 16:45:00 GMT",
+    "summary_vi": "Các cơ quan chức năng đã ban hành các quy định cuối cùng nhằm hiện đại hóa khung vốn pháp định và củng cố sự vững mạnh của hệ thống ngân hàng.",
+    "open_question_vi": "Những thay đổi cụ thể trong khung vốn pháp định này sẽ ảnh hưởng như thế nào đến hoạt động của các ngân hàng thương mại?",
+    "learned_at": "2026-12-11T19:28:12+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "48dca8410a46db70",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Basic Object Motion",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+    "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+    "published": "Fri, 11 Dec 2026 17:05:34 +0000",
+    "summary_vi": "Tài liệu giải thích các khái niệm cơ bản về chuyển động của vật thể trong không gian ba chiều thông qua hai hình thức là tịnh tiến và xoay.",
+    "open_question_vi": "Các nguyên lý về chuyển động này được ứng dụng như thế nào trong các nghiên cứu hàng không cụ thể của NASA?",
+    "learned_at": "2026-12-11T19:28:12+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "86269aa9843e48ac",
     "category": "technology",
     "source": "blog.python.org",
