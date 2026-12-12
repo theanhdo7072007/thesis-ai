@@ -1,5 +1,47 @@
 [
   {
+    "id": "8855bc9babf29b29",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve issues FOMC statement",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "snippet": "Federal Reserve issues FOMC statement",
+    "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang (Fed) đã đưa ra tuyên bố chính thức từ cuộc họp của Ủy ban Thị trường Mở Liên bang (FOMC). Nội dung chi tiết của tuyên bố này không được cung cấp trong bản tóm tắt.",
+    "open_question_vi": "Các quyết định cụ thể về chính sách tiền tệ được đưa ra trong tuyên bố này là gì?",
+    "learned_at": "2026-12-12T18:04:47+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "0d24312979791744",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "snippet": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang và FOMC đã công bố các dự báo kinh tế dựa trên cuộc họp diễn ra từ ngày 8 đến ngày 9 tháng 12 năm 2026.",
+    "open_question_vi": "Các chỉ số dự báo kinh tế chính mà Fed đưa ra cho giai đoạn tới là gì?",
+    "learned_at": "2026-12-12T18:04:47+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "6e8372986f92f228",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Historical Wind Tunnel Gallery",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+    "snippet": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+    "published": "Fri, 11 Dec 2026 19:22:28 +0000",
+    "summary_vi": "NASA cung cấp một bộ sưu tập ảnh lịch sử về các đường hầm gió, bao gồm cả những đường hầm do học sinh xây dựng như một phần của hướng dẫn về hàng không.",
+    "open_question_vi": "Những tiến bộ kỹ thuật nào đã được ghi nhận từ việc sử dụng các đường hầm gió lịch sử này?",
+    "learned_at": "2026-12-12T18:04:47+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "0a82cc59f42bc87c",
     "category": "finance",
     "source": "www.federalreserve.gov",
