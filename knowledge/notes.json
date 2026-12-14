@@ -1,5 +1,19 @@
 [
   {
+    "id": "53689571f262415c",
+    "category": "technology",
+    "source": "blog.python.org",
+    "title": "Stable ABI for Free-Threaded Builds",
+    "url": "https://blog.python.org/2026/12/abi3t/",
+    "snippet": "",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "summary_vi": "Bài viết thảo luận về việc thiết lập ABI ổn định cho các bản dựng Python hỗ trợ đa luồng tự do (free-threaded builds). Thông tin chi tiết về nội dung cụ thể không được cung cấp trong đoạn trích dẫn.",
+    "open_question_vi": "Cơ chế kỹ thuật cụ thể để duy trì tính ổn định của ABI trong môi trường đa luồng tự do của Python là gì?",
+    "learned_at": "2026-12-14T19:06:00+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "c10962271c1e4b95",
     "category": "science",
     "source": "www.nasa.gov",
