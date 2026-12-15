@@ -1,5 +1,19 @@
 [
   {
+    "id": "2bddf447a1e19eb5",
+    "category": "technology",
+    "source": "blog.python.org",
+    "title": "Python 3.16.0 alpha 3 is now available",
+    "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+    "snippet": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
+    "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "summary_vi": "Phiên bản thử nghiệm Python 3.16.0 alpha 3 đã được phát hành, giới thiệu toán tử ?? mới để cung cấp giá trị thay thế khi một biến có giá trị None.",
+    "open_question_vi": "Toán tử ?? mới này sẽ ảnh hưởng như thế nào đến cú pháp và hiệu suất của các mã nguồn Python hiện có?",
+    "learned_at": "2026-12-15T22:59:19+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "53689571f262415c",
     "category": "technology",
     "source": "blog.python.org",
