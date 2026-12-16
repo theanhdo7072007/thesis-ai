@@ -1,5 +1,19 @@
 [
   {
+    "id": "e337042c10ce8f84",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+    "snippet": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
+    "published": "Wed, 16 Dec 2026 13:16:11 +0000",
+    "summary_vi": "Micah Jones đã chuyển đổi từ vị trí nhà thầu sang công chức tại Trung tâm Vũ trụ Stennis của NASA sau gần ba thập kỷ làm việc trong lĩnh vực lắp đặt và bảo trì hệ thống ống dẫn phức tạp cho tên lửa.",
+    "open_question_vi": "Những đóng góp cụ thể của Micah Jones trong các dự án tên lửa quan trọng tại Trung tâm Vũ trụ Stennis là gì?",
+    "learned_at": "2026-12-16T14:18:06+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "2bddf447a1e19eb5",
     "category": "technology",
     "source": "blog.python.org",
