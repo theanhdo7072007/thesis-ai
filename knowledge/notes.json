@@ -1,5 +1,19 @@
 [
   {
+    "id": "7e1ae5dbca1fab41",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+    "snippet": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+    "published": "Wed, 16 Dec 2026 16:45:01 +0000",
+    "summary_vi": "Tàu vũ trụ OSIRIS-APEX của NASA đã chụp ảnh Trái Đất vào ngày 23 tháng 9 năm 2025 khi bay ngang qua ở độ cao khoảng 2.100 dặm. Hình ảnh được ghi lại bởi camera StowCam cho thấy một phần thiết bị của tàu cùng với khung cảnh Trái Đất.",
+    "open_question_vi": "Mục tiêu chính của việc OSIRIS-APEX thực hiện thao tác bay ngang qua Trái Đất ở khoảng cách này là gì?",
+    "learned_at": "2026-12-17T09:44:21+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "e337042c10ce8f84",
     "category": "science",
     "source": "www.nasa.gov",
