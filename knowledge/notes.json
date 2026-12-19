@@ -1,5 +1,33 @@
 [
   {
+    "id": "716d09a45ee61345",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "snippet": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang đã thông báo chấm dứt hành động thực thi pháp luật đối với Peoples-Marion Bancorp, Inc. và The Peoples Bank.",
+    "open_question_vi": "Lý do cụ thể dẫn đến việc chấm dứt hành động thực thi pháp luật này là gì?",
+    "learned_at": "2026-12-19T09:08:37+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "578d573fc5aad432",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+    "snippet": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+    "published": "Sat, 19 Dec 2026 03:21:02 +0000",
+    "summary_vi": "NASA đã công bố dữ liệu hiệu suất từ thử nghiệm giàn thử nghiệm cánh nghiêng (TWTR1) nhằm hỗ trợ phát triển các công cụ thiết kế cho máy bay cất cánh và hạ cánh thẳng đứng.",
+    "open_question_vi": "Dữ liệu từ thử nghiệm TWTR1 sẽ ảnh hưởng như thế nào đến việc phát triển các tiêu chuẩn thiết kế cho thị trường Hàng không Đô thị Tiên tiến?",
+    "learned_at": "2026-12-19T09:08:37+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "8180dba282188de8",
     "category": "finance",
     "source": "www.federalreserve.gov",
