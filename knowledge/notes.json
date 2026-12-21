@@ -1,5 +1,19 @@
 [
   {
+    "id": "6f4687eb996688ed",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+    "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "snippet": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
+    "published": "Fri, 18 Dec 2026 20:21:49 +0000",
+    "summary_vi": "NASA và Eta Space đang chuẩn bị phóng thử nghiệm công nghệ quản lý chất lỏng đông lạnh (LOXSAT) trên quỹ đạo Trái đất thấp để hỗ trợ các sứ mệnh thám hiểm không gian sâu. Dự án này sẽ kéo dài chín tháng nhằm kiểm tra các công nghệ đẩy tiên tiến.",
+    "open_question_vi": "Những thách thức kỹ thuật cụ thể nào mà công nghệ quản lý chất lỏng đông lạnh cần vượt qua để đảm bảo hiệu quả trong môi trường không gian sâu?",
+    "learned_at": "2026-12-21T10:28:41+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "f244e535399f8e03",
     "category": "science",
     "source": "www.nasa.gov",
