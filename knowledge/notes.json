@@ -1,5 +1,33 @@
 [
   {
+    "id": "74775371bbd92ef7",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until it",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "snippet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+    "summary_vi": "Cục Dự trữ Liên bang Mỹ thông báo sẽ duy trì yêu cầu vốn bổ sung đối với các ngân hàng lớn và phức tạp nhất ở mức của năm 2026 cho đến hết ngày 31 tháng 12 năm 2027.",
+    "open_question_vi": "Khi nào quy định cuối cùng về việc sửa đổi yêu cầu vốn này sẽ chính thức có hiệu lực?",
+    "learned_at": "2026-12-22T10:07:33+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "bad74d8359e6338c",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "snippet": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+    "published": "Mon, 21 Dec 2026 22:06:50 +0000",
+    "summary_vi": "NASA đã ký hợp đồng trị giá khoảng 160 triệu USD với Voyager Technologies để vận chuyển thiết bị LID-1 của Northrop Grumman đến cực Nam của Mặt Trăng nhằm phục vụ phát triển căn cứ.",
+    "open_question_vi": "Các tùy chọn bổ sung trong hợp đồng này bao gồm những nhiệm vụ cụ thể nào ngoài việc vận chuyển thiết bị?",
+    "learned_at": "2026-12-22T10:07:33+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "6f4687eb996688ed",
     "category": "science",
     "source": "www.nasa.gov",
