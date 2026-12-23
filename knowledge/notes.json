@@ -1,5 +1,19 @@
 [
   {
+    "id": "b4cd195f2183a050",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "snippet": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+    "published": "Tue, 22 Dec 2026 22:28:49 +0000",
+    "summary_vi": "NASA đang chuẩn bị đưa tên lửa SLS ra bệ phóng 39B tại Trung tâm Vũ trụ Kennedy để thực hiện thử nghiệm nạp nhiên liệu cho sứ mệnh Artemis III. Quá trình di chuyển dự kiến bắt đầu vào sáng ngày 28 tháng 12 năm 2026.",
+    "open_question_vi": "Kết quả của thử nghiệm nạp nhiên liệu này sẽ ảnh hưởng như thế nào đến lịch trình phóng chính thức của sứ mệnh Artemis III?",
+    "learned_at": "2026-12-23T09:54:50+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "74775371bbd92ef7",
     "category": "finance",
     "source": "www.federalreserve.gov",
