@@ -1,5 +1,19 @@
 [
   {
+    "id": "8dea521fff24edcb",
+    "category": "technology",
+    "source": "blog.python.org",
+    "title": "Modernising speed.python.org",
+    "url": "https://blog.python.org/2026/12/spe-refresh/",
+    "snippet": "What happened to the benchmark results on the Python Speed Center homepage?",
+    "published": "Sun, 27 Dec 2026 00:00:00 GMT",
+    "summary_vi": "Bài viết thảo luận về việc cập nhật và hiện đại hóa trang web đo lường hiệu năng speed.python.org, đồng thời đặt câu hỏi về tình trạng các kết quả đo lường trên trang chủ.",
+    "open_question_vi": "Những thay đổi cụ thể nào đã được thực hiện trong quá trình hiện đại hóa trang web và chúng ảnh hưởng thế nào đến dữ liệu đo lường?",
+    "learned_at": "2026-12-28T11:22:02+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "75bba19e0a126e8e",
     "category": "science",
     "source": "www.nasa.gov",
