@@ -1,5 +1,19 @@
 [
   {
+    "id": "01733e69ea2847a0",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "snippet": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+    "published": "Mon, 28 Dec 2026 20:58:44 +0000",
+    "summary_vi": "NASA đang mở rộng hợp tác quốc tế thông qua Hiệp định Artemis, với mục tiêu đạt được sự tham gia của 40% các quốc gia trên thế giới vào năm 2027 để thúc đẩy hoạt động khám phá không gian hòa bình và minh bạch.",
+    "open_question_vi": "Những quốc gia cụ thể nào đã tham gia Hiệp định Artemis và các cam kết cụ thể của họ là gì?",
+    "learned_at": "2026-12-29T10:53:43+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "8dea521fff24edcb",
     "category": "technology",
     "source": "blog.python.org",
