@@ -1,5 +1,33 @@
 [
   {
+    "id": "3bbc8e24ac684060",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "snippet": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "published": "Tue, 29 Dec 2026 19:00:00 GMT",
+    "summary_vi": "Các cơ quan quản lý đã công bố ngưỡng quy mô tài sản hàng năm theo các quy định của Đạo luật Tái đầu tư Cộng đồng.",
+    "open_question_vi": "Những thay đổi cụ thể về ngưỡng quy mô tài sản trong năm nay là gì và chúng ảnh hưởng như thế nào đến các tổ chức tài chính?",
+    "learned_at": "2026-12-30T10:40:21+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "cf2888090249b79c",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA Awards Program Analysis, Support Services Contract",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+    "snippet": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+    "published": "Tue, 29 Dec 2026 21:05:59 +0000",
+    "summary_vi": "NASA đã trao hợp đồng dịch vụ hỗ trợ phân tích và kiểm soát chương trình (PAAC VI) cho công ty X3M Systems, LLC với giá trị tối đa là 495 triệu USD trong thời hạn 5 năm.",
+    "open_question_vi": "Phạm vi công việc cụ thể mà X3M Systems, LLC sẽ thực hiện trong hợp đồng PAAC VI này là gì?",
+    "learned_at": "2026-12-30T10:40:21+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "01733e69ea2847a0",
     "category": "science",
     "source": "www.nasa.gov",
