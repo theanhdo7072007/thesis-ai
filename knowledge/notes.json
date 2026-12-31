@@ -1,5 +1,33 @@
 [
   {
+    "id": "8fae97a2f64f62a7",
+    "category": "finance",
+    "source": "www.federalreserve.gov",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "snippet": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+    "summary_vi": "Tài liệu này ghi lại biên bản cuộc họp của Ủy ban Thị trường Mở Liên bang (FOMC) diễn ra vào ngày 8-9 tháng 12 năm 2026.",
+    "open_question_vi": "Những quyết định cụ thể nào về chính sách tiền tệ đã được FOMC thông qua trong cuộc họp này?",
+    "learned_at": "2026-12-31T10:47:40+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
+    "id": "ef13f578d656179c",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "2026 NASA Engineering & Safety Center Honor Awards",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+    "snippet": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
+    "published": "Wed, 30 Dec 2026 20:20:27 +0000",
+    "summary_vi": "Trung tâm An toàn và Kỹ thuật NASA đã trao giải thưởng vinh danh cho các cá nhân như Janelle L. Coutts, Susana P. Douglas và Tiến sĩ Jessica A. Gaskin vì những đóng góp xuất sắc trong lĩnh vực kỹ thuật và lãnh đạo.",
+    "open_question_vi": "Những đổi mới cụ thể nào từ các cá nhân này đã giúp cải thiện quy trình đánh giá linh kiện thương mại tại NASA?",
+    "learned_at": "2026-12-31T10:47:40+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "3bbc8e24ac684060",
     "category": "finance",
     "source": "www.federalreserve.gov",
