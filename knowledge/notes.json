@@ -1,5 +1,19 @@
 [
   {
+    "id": "dfdce0165ba5a48d",
+    "category": "science",
+    "source": "www.nasa.gov",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "snippet": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+    "published": "Fri, 01 Jan 2027 03:02:03 +0000",
+    "summary_vi": "Tổng thống Donald J. Trump đã ký Đạo luật Ủy quyền NASA năm 2026 vào ngày 30 tháng 12, nhằm thiết lập định hướng lập pháp và ngân sách cho cơ quan này trong năm tài chính 2027. Đạo luật này tập trung vào việc thúc đẩy vai trò lãnh đạo của Mỹ trong lĩnh vực thám hiểm không gian, khoa học và công nghệ hàng không.",
+    "open_question_vi": "Các ưu tiên cụ thể về ngân sách và mục tiêu thám hiểm không gian được quy định trong Đạo luật Ủy quyền NASA 2026 là gì?",
+    "learned_at": "2027-01-01T10:58:57+00:00",
+    "review_status": "needs_review",
+    "evidence_level": "one_rss_excerpt"
+  },
+  {
     "id": "8fae97a2f64f62a7",
     "category": "finance",
     "source": "www.federalreserve.gov",
